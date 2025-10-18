@@ -1,0 +1,19 @@
+server:
+  port: 8888
+spring:
+  application:
+    name: MyStore
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mystore?serverTimeZone=America/São_Paulo
+    username: postgres
+    password: 123456
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  mvc:
+    hiddenmethod:
+      filter:
+        enabled: true
+
+
